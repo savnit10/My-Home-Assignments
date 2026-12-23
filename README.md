@@ -5,7 +5,6 @@ This repository contains my JavaScript, TypeScript and Playwright learning assig
 ## Learning Progress
 
 - Home Assignments
-- Week 1 - Day 1
 - Week 1 - Day 2
 
 ## Technologies
