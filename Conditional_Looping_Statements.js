@@ -9,7 +9,7 @@ Assignment Requirements:
 4. Call the function and print the result */
 
 //#1
-/* function isOddOrEven(num)
+ function isOddOrEven(num)
 {
     if (num%2 === 0)
     {
@@ -25,7 +25,7 @@ isOddOrEven(5)
 isOddOrEven(40)
 isOddOrEven(0)
 isOddOrEven(-20)
-isOddOrEven(-15) */
+isOddOrEven(-15) 
 
 
 /* #2
@@ -41,7 +41,7 @@ Assignment Requirements:
 5. Call the function and print the result. */
 
 
-/* function isNumber(num)
+function isNumber(num)
 {
     if (num > 0){
         console.log("Given number is Positive")
@@ -56,7 +56,7 @@ Assignment Requirements:
 isNumber(100)
 isNumber(-100)
 isNumber(0)
-isNumber(0.5) */
+isNumber(0.5) 
 
 
 
@@ -77,7 +77,7 @@ Call that function from the javascript */
 
 
 
-/* function launchBrowser(browserName){
+function launchBrowser(browserName){
     
     if (browserName == "chrome")
     {
@@ -91,7 +91,7 @@ launchBrowser("chrome")
 launchBrowser("Edge")
 launchBrowser("Firefox")
 launchBrowser("CHROME")
-launchBrowser("Chrome") */
+launchBrowser("Chrome") 
 
 
 function runTests(testType){
