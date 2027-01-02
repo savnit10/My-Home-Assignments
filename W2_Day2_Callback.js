@@ -15,7 +15,7 @@ browser version after the 2-second delay.
 let browser = "Chrome"
 
 function checkBrowserVersion(cb){
-    setTimeout(()=>{cb()}, 5000)
+    setTimeout(()=>{cb()}, 2000)
 }
 
 function logFunction(){
